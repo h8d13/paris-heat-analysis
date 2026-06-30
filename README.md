@@ -2,8 +2,6 @@
 
  Source: ERA5 analysis, central-Paris grid cell, daily Tmax/Tmin via the free
 [Open-Meteo archive API](https://open-meteo.com/en/docs/historical-weather-api).
-Capped at 2025 so every decade is complete years (partial 2026, the event
-that prompted this, is excluded).
 
 ## Run
 
