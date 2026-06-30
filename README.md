@@ -30,7 +30,6 @@ is flat: the weather did not get jumpier, the peaks got higher.
 
 Tropical nights (Tmin ≥ 20°C) are the variable that tracks the death tolls
 (2003, 2026), not the afternoon peak: no overnight recovery is what kills.
-Up ~35× off the 1960s. The lever is night-time cooling (ventilation,
-thermal mass, cooling centres open overnight), not more daytime AC.
+Up ~35× off the 1960s.
 
 
