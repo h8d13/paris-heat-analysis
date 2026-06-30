@@ -19,8 +19,8 @@ Only dep is `matplotlib`.
 ![Hot-day frequency](figures/01_hot_day_frequency.png)
 
 ≥35°C summer days went from ~0.4 to ~2.3 per summer (1940s → 2020s); the
-whole hot-day distribution shifts up. Day-to-day volatility, by contrast,
-is flat: the weather did not get jumpier, the peaks got higher.
+whole hot-day distribution shifts up. Day-to-day volatility stays flat
+across the record.
 
 ### The actionable one: overnight heat
 
